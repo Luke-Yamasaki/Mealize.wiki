@@ -11,10 +11,10 @@
 # User Authentication
 ## Demo
 #### As a demo user:
-> * I want to skip authentication at the click of a button.
+> * I want to login in with two clicks. One to open the login/signup form and one to click a demo button.
 > * I expect to find a demo user button in both the log in and sign up forms.
-> * I want to do everything a normal user can do.
-> * I do not expect to be able to change demo-user account settings.
+> * I expect to have access to all features of the website.
+> * I do not expect to be able to change user settings.
 
 ## Non-User
 #### As an unregistered user:
