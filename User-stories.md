@@ -19,18 +19,17 @@
 ## Non-User
 #### As an unregistered user:
 > * I want to be able to search and filter items and requests.
-> * I want to search for businesses and non profits.
+> * I want to search for businesses and nonprofits.
 > * I want to see individual organization pages.
 
 ## Sign Up
-#### As a new user:
-> * I want to sign up for Mealize via a sign up form.
+#### As a potential new user:
 > * I want to be able to find the sign up form quickly in the navbar.
 #### When I click on the sign up button:
-> * I expect to signup via a modal form.
+> * I expect to signup via a popup or modal form.
 > * I expect to select my organization and enter important information.
+> * I do not want to see all inputs at once. I expect to see a 'next' navigation button.
 > * I expect to see a 'X' button to clear entries and an eye icon to see passwords I enter.
-> * I do not like captchas.
 > * I expect to be redirected to the home page after successfully signing up.
 #### When I enter bad data on the sign up form:
 > * I would like the website to display descriptive errors and keep all input.
