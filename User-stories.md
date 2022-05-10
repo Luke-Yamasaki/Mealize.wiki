@@ -42,7 +42,7 @@ As a logged out user:
 #### When I click the log in button:
 > * I expect the same layout of having a popup or modal form.
 > * I would like to enter my email or phone number and password on a clearly laid out form.
-> * After logging in, I just want the modal to close so that I do not get navigated elsewhere.
+> * After logging in, I just want the modal to close so that I do not get redirected elsewhere.
 #### When I enter invalid data on the log-in form:
 > * I would like the website to display descriptive errors and keep all input.
 > * I want to know exactly why my input failed and I do not want to enter in information again.
