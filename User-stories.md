@@ -17,7 +17,7 @@
 > * I expect to have access to all features of the website.
 > * I do not expect to be able to change user settings.
 
-## Non-User
+## Visiting user
 #### As an unregistered user:
 > * I want to be able to search and filter items and requests.
 > * I want to search for businesses and nonprofits.
