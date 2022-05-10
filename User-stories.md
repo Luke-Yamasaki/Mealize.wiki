@@ -18,20 +18,23 @@
 
 ## Non-User
 #### As an unregistered user:
-> * I want to be able to explore FindTable without having to create an account.
-> * I want to search for restaurants by cuisine or name.
-> * I want to see restaurants.
+> * I want to be able to search and filter items and requests.
+> * I want to search for businesses and non profits.
+> * I want to see individual organization pages.
 
 ## Sign Up
 #### As a new user:
-> * I want to sign up for FindTable via a sign-up form.
-#### When I'm on the /signup page:
-> * I would like to just enter my email, first name, last name, age, password and confirmed password on a clearly laid out form.
+> * I want to sign up for Mealize via a sign up form.
+> * I want to be able to find the sign up form quickly in the navbar.
+#### When I click on the sign up button:
+> * I expect to signup via a modal form.
+> * I expect to select my organization and enter important information.
+> * I expect to see a 'X' button to clear entries and an eye icon to see passwords I enter.
 > * I do not like captchas.
-> * I expect to be redirected to the home page upon successful sign up.
-#### When I enter invalid data on the sign-up form:
-> * I would like the website to display errors and keep all input except for the password and confirmed password.
-> * I want to see why my input failed and I do not want to enter in information again.
+> * I expect to be redirected to the home page after successfully signing up.
+#### When I enter bad data on the sign up form:
+> * I would like the website to display descriptive errors and keep all input.
+> * I want to know why my input failed and I do not want to enter in information again.
 
 ## Log In
 As a logged out user:
