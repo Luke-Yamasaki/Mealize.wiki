@@ -1,9 +1,9 @@
 # **Index**
-* [User Authentication](https://github.com/willkee/FindTable/wiki/User-Stories#user-authentication)
-* [Restaurants](https://github.com/willkee/FindTable/wiki/User-Stories#restaurants---return-to-top)
-* [Reservations](https://github.com/willkee/FindTable/wiki/User-Stories#reservations---return-to-top)
-* [Ratings & Reviews](https://github.com/willkee/FindTable/wiki/User-Stories#ratings--reviews---return-to-top)
-* [Favorites](https://github.com/willkee/FindTable/wiki/User-Stories#favorites---return-to-top)
+* [User Authentication]
+* [Items]
+* [Requests]
+* [Request Pick up]
+* [Message]
 
 
 
