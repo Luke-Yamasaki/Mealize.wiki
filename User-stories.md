@@ -12,7 +12,8 @@
 ## Demo
 #### As a demo user:
 > * I want to login in with two clicks. One to open the log in or sign up form and one to click a demo button.
-> * I expect to find a demo user button in both the log in and sign up forms.
+> * I want to demo the nonprofit manager, volunteer and business manager experiences.
+> * I expect to find demo user buttons in both the log in and sign up forms.
 > * I expect to have access to all features of the website.
 > * I do not expect to be able to change user settings.
 
@@ -27,7 +28,7 @@
 > * I want to be able to find the sign up form quickly in the navbar.
 #### When I click on the sign up button:
 > * I expect to signup via a popup or modal form.
-> * I expect to select my organization and enter important information.
+> * I expect to select my organization and enter my role in the nonprofit or business.
 > * I do not want to see all inputs at once. I expect to see a 'next' navigation button.
 > * I expect to see a 'X' button to clear entries and an eye icon to see passwords I enter.
 > * I expect to be redirected to the home page after successfully signing up.
@@ -55,15 +56,18 @@ As a logged out user:
 
 
 
-# Restaurants - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
-## Create a restaurant listing
-#### As a logged in user:
-> * I want to create a new restaurant listing with all its details in a form.
+# Items
+## Create a new food item
+#### As a logged in business manager:
+> * I expect to find a post button either in the navbar or somewhere near the top of the page.
+> * I expect to see a popup or modal form, since the log in and sign up forms were modals.
+#### When I'm creating a new item:
+> * I want to create a new item post by uploading an image of leftover food.
+> * I expect to enter an expiration date and quantity.
+> * I want to preview my item before submitting it.
 #### When I submit:
-> * I expect to be redirected to the new listing
-#### When I'm creating a new listing:
-> * I expect to be able to detail the kind of cuisine the restaurant serves
-> * I expect to be able to provide information regarding the restaurant's hours, location, contact information, and other related details.
+> * I expect to be redirected to the news feed with my post at the very top. 
+
 
 ## Read Restaurant Listings
 #### Regardless of being logged in:
