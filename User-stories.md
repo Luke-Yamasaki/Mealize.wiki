@@ -68,6 +68,18 @@ As a logged out user:
 #### When I submit:
 > * I expect to be redirected to the news feed with my post at the very top. 
 
+# Requests
+## Create a new request
+#### As a logged in nonprofit manager:
+> * I expect to find a post button either in the navbar or somewhere near the top of the page.
+> * I expect to see a popup or modal form, since the log in and sign up forms were modals.
+#### When I'm creating a new request:
+> * I want to create a new request post by Entering a short title, a description about what I'm looking for and the quantity I would like.
+> * I expect to enter an end date for the post in case it is a temporary need.
+> * I want to preview my request before submitting it.
+#### When I submit:
+> * I expect to be redirected to the news feed with my request at the very top. 
+
 
 ## Read Restaurant Listings
 #### Regardless of being logged in:
