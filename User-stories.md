@@ -11,7 +11,7 @@
 # User Authentication
 ## Demo
 #### As a demo user:
-> * I want to login in with two clicks. One to open the login/signup form and one to click a demo button.
+> * I want to login in with two clicks. One to open the log in or sign up form and one to click a demo button.
 > * I expect to find a demo user button in both the log in and sign up forms.
 > * I expect to have access to all features of the website.
 > * I do not expect to be able to change user settings.
