@@ -37,20 +37,22 @@
 
 ## Log In
 As a logged out user:
-> * I want to be able to log in to the website via a log-in form.
-#### When I'm on the /login page:
-> * I would like to enter my email and password on a clearly laid out form.
-> * After logging in, I want to be redirected to my newsfeed.
+> * I want to find the log in button quickly in the navbar.
+#### When I click the log in button:
+> * I expect the same layout of having a popup or modal form.
+> * I would like to enter my email or phone number and password on a clearly laid out form.
+> * After logging in, I just want the modal to close so that I do not get navigated elsewhere.
 #### When I enter invalid data on the log-in form:
-> * I would like the website to display errors and keep all input except for the password and confirmed password.
-> * I want to see why my input failed and I do not want to enter in information again.
+> * I would like the website to display descriptive errors and keep all input.
+> * I want to know exactly why my input failed and I do not want to enter in information again.
 
 ## Log Out
 #### As a logged in user:
-> * I want to log out by clicking Log out or Sign out in the user icon dropdown menu within the navigation bar.
+> * I expect to find the log out button within the navbar.
+> * If I cannot find the log out button fast, I will get frustrated.
 #### While on any page of the site:
-> * I expect to find a log out option in the user icon dropdown menu within the navigation bar.
-> * I expect to be redirected to the /welcome or /login page.
+> * I expect to find the log out button in the navbar.
+
 
 
 # Restaurants - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
