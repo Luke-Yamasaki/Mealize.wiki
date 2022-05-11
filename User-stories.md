@@ -124,32 +124,31 @@ As a logged out user:
 
 
 # Messages
-## Create a rating and review
+## Sending a message
+#### As a logged in nonprofit or business manager:
+> * I want to be able to click on the ask a question button to send a message to a user
+> * I want to be able to respond to messages with an easy to use interface.
+
+#### As a volunteer:
+> * I do not expect to be able to send messages to businesses
+> * I expect to be able to communicate with my manager through messages
+> * I expect to be able to send emergency messages to my manager
+
+## Read Messages
 #### As a logged in user:
-> * I want to be able to leave a rating with a review of a restaurant that I have had a reservation at
+> * I want to be able to see all of my messages by clicking the inbox icon
+> * I want to be able to filter through messages by date
+> * I expect to see a notification either in the notification bar or a red dot on the top right corner of the inbox icon
 
-#### As an unregistered user:
-> * I expect to be prompted to sign in if I would like to leave a review for a restaurant
-
-## Read Ratings and Reviews
+## Update Messages
 #### As a logged in user:
-> * I want to be able to see my previous reviews and which restaurant they belong to
-> * I expect to see all the other reviews for the restaurant I am also leaving a review on
+> * I expect to be able to edit my messages by clicking on an edit button or underlined red text
+> * I expect to see the old message get crossed out like on Slack or see an 'edited' text outside of the message container
 
-#### As an unregistered user:
-> * I want to be able to see all the reviews of a restaurant
-
-## Update Ratings and Reviews
+## Delete Messages
 #### As a logged in user:
-> * I expect there to be an edit button attached to any review that belongs to me
-> * I expect to be taken to a form that pre-populates previous review I left, but does not allow me to edit it, but add an update if I have revisited the restaurant.
-> * I want to be able to change my rating of the restaurant.
-
-## Delete Ratings and Reviews
-#### As a logged in user:
-> * I expect there to be a delete button to remove the review I have left.
-> * I expect my previous review to be removed and replaced with a 'redacted' review box.
-
+> * I expect there to be a delete button or underlined red text next to my message
+> * I expect my previous message container to have a grey fill with text saying 'deleted message' with a timestamp
 
 # Favorites
 ## Adding to Favorites
