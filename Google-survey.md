@@ -59,6 +59,7 @@
 > #### * Yes I do. Almost all food that is prepared whether in a a hospital or restaurant can be donated. The biggest obstacle is the FDA and other laws that prohibit it due to sanitation/health laws, avoidance to legality issues (i.e.being sued for someone getting sick) and just plain greed.
 > #### * I think some do and others may toss expired food
 > #### * Yes
+
 ## Survey responses from 2022:
 #### 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
 #### 2. Did your employer throw out surplus food, excluding consumer waste?
