@@ -14,12 +14,12 @@
 #### 11. Were you gifted surplus food to take home?
 #### 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
 
-# Survey responses from 2021:
-1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
-> * Actually worked in a hospital kitchen at Littleton Adventist Hospital
-> * Marriot hotel
-> * Homegrown Tap & Dough in Olde Town Arvada
-> * King Soopers
+## Survey responses from 2021:
+#### 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
+> ##### * Actually worked in a hospital kitchen at Littleton Adventist Hospital
+> ##### * Marriot hotel
+> ##### * Homegrown Tap & Dough in Olde Town Arvada
+> ##### * King Soopers
 
 ## Survey responses from 2022:
 
