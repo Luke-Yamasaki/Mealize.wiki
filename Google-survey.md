@@ -56,14 +56,35 @@
 
 #### 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
 > #### * I haven't worked in the food industry but I have family who have worked in the grocery industry. They have commented that there is an immense amount of food that is wasted.
-> #### * Yes I do. Almost all food that is prepared whether in a a hospital or restaurant can be donated. The biggest obstacle is the FDA and other laws that prohibit it due to sanitation/health laws, avoidance to legality issues (i.e.being sued for someone getting sick) and just plain greed.
+> #### * Yes I do. Almost all food that is prepared whether in a hospital or restaurant can be donated. The biggest obstacle is the FDA and other laws that prohibit it due to sanitation/health laws, avoidance to legality issues (i.e.being sued for someone getting sick) and just plain greed.
 > #### * I think some do and others may toss expired food
 > #### * Yes
 
 ## Survey responses from 2022:
 #### 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
+> #### * Chilis
+> #### * Wishbone Chicken
+> #### * Publix
+> #### * Subway
+> #### * Amazon test labs & Stores
+> #### * pho kim long
+> #### * Jet's Pizza
+> #### * Istanbul FoodLovers
+> #### * Ox
+
 #### 2. Did your employer throw out surplus food, excluding consumer waste?
+![Screenshot 2022-05-10 191614](https://user-images.githubusercontent.com/89368363/167749579-f2082505-1e24-450e-9c10-617eaee30a53.png)
+
 #### 3. If you answered yes to the previous question, what kind of products did your employer discard?
+> #### * Expired product, so anything from salsa to ranch, meat as well
+> #### * Noodles, Fries
+> #### * Deli products--fried chicken, deli meat, deli cheese, sandwiches, salads, puddings, sandwich ingredients
+> #### * Bread, cookies, and meat
+> #### * If bad or expired dates - the rest if still good would get donated to food banks & Mary's place same day for that night hand outs.
+> #### * Vegetables and fruits that had 'gone bad'
+> #### * Unused Pizza Dough
+> #### * Chicken and Lamb Kebabs, pita bread, yoghurt, salads
+
 #### 4. Did your organization donate surplus food to nonprofits?
 #### 5. If you answered 'Yes' to the previous question, what kind of products were donated?
 #### 6. Did your employer sell surplus food to discounted markets such as Grocery Outlet?
