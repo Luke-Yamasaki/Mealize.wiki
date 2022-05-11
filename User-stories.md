@@ -105,27 +105,25 @@ As a logged out user:
 > * When the create reservation modal is displayed I expect to see a list of time slots as well as the business's address.
 
 ## Read Reservations
-#### As a logged in or logged out user:
-> * I want to be able to view open reservation time slots for a specific restaurant
-> * When I am on the home page or discover/explore page I expect to see the nearest 3 available time slots for a specific restaurant
-> * When I am on a specific restaurant's page I expect to see all available time slots for a specific restaurant
+#### As a logged in nonprofit manager:
+> * When I am on a specific business's page I want to view business hours and open reservation time slots
+> * When I'm on my profile settings page I expect my current reservations to be displayed if I click on the reservations tab
+> * I also expect to see requests in process in the notification bar directly under the navbar.
 
 ## Update Reservation
-#### As a logged in user:
-> * I want to be able to update a reservation for a specific restaurant
-> * When I'm on my profile page I expect my current reservations to be displayed if I click on the reservations tab
-> * I can see a calendar link in the navigation bar to easily modify an existing reservation
-> * When a current reservation is displayed I expect to be able to click 'modify' to display the reservation edit modal and upon submitting, the reservation will be updated
+#### As a logged in nonprofit manager:
+> * I want to be able to update a reservation for an item by clicking on the item in my feed, notification bar or profile settings page.
+> * When a current reservation is displayed I expect to be able to click 'edit' to display the reservation edit modal.
+> * If my new request time is valid, I want the item to update.
 
 ## Delete Reservation
-#### As a logged in user:
-> * I want to be able to delete a reservation for a specific restaurant
-> * I can see a calendar link in the navigation bar to easily delete an existing reservation
-> * When I'm on my profile page I expect my current reservations to be displayed if I click on the 'reservations' tab
-> * When a current reservation is displayed I expect to be able to click 'delete' to display the reservation edit modal and upon submitting, the reservation will be deleted
+#### As a logged in nonprofit manager:
+> * I want to be able to delete a reservation
+> * I expect to follow the same steps as editing, but press a button with a different color
+> * I expect to see a warning message before I confirm the deletion
 
 
-# Ratings & Reviews - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
+# Messages
 ## Create a rating and review
 #### As a logged in user:
 > * I want to be able to leave a rating with a review of a restaurant that I have had a reservation at
