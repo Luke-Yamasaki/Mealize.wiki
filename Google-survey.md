@@ -55,35 +55,35 @@
 ![Screenshot 2022-05-10 190834](https://user-images.githubusercontent.com/89368363/167748965-977ff839-56b4-4a2c-9ddd-13c0ef537a58.png)
 
 #### 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
-> #### * I haven't worked in the food industry but I have family who have worked in the grocery industry. They have commented that there is an immense amount of food that is wasted.
-> #### * Yes I do. Almost all food that is prepared whether in a hospital or restaurant can be donated. The biggest obstacle is the FDA and other laws that prohibit it due to sanitation/health laws, avoidance to legality issues (i.e.being sued for someone getting sick) and just plain greed.
-> #### * I think some do and others may toss expired food
-> #### * Yes
+> * #### I haven't worked in the food industry but I have family who have worked in the grocery industry. They have commented that there is an immense amount of food that is wasted.
+> * #### Yes I do. Almost all food that is prepared whether in a hospital or restaurant can be donated. The biggest obstacle is the FDA and other laws that prohibit it due to sanitation/health laws, avoidance to legality issues (i.e.being sued for someone getting sick) and just plain greed.
+> * #### I think some do and others may toss expired food
+> * #### Yes
 
 ## Survey responses from 2022:
 #### 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
-> #### * Chilis
-> #### * Wishbone Chicken
-> #### * Publix
-> #### * Subway
-> #### * Amazon test labs & Stores
-> #### * pho kim long
-> #### * Jet's Pizza
-> #### * Istanbul FoodLovers
-> #### * Ox
+> * #### Chilis
+> * #### Wishbone Chicken
+> * #### Publix
+> * #### Subway
+> * #### Amazon test labs & Stores
+> * #### Pho Kim Long
+> * #### Jet's Pizza
+> * #### Istanbul FoodLovers
+> * #### Ox
 
 #### 2. Did your employer throw out surplus food, excluding consumer waste?
 ![Screenshot 2022-05-10 191614](https://user-images.githubusercontent.com/89368363/167749579-f2082505-1e24-450e-9c10-617eaee30a53.png)
 
 #### 3. If you answered yes to the previous question, what kind of products did your employer discard?
-> #### * Expired product, so anything from salsa to ranch, meat as well
-> #### * Noodles, Fries
-> #### * Deli products--fried chicken, deli meat, deli cheese, sandwiches, salads, puddings, sandwich ingredients
-> #### * Bread, cookies, and meat
-> #### * If bad or expired dates - the rest if still good would get donated to food banks & Mary's place same day for that night hand outs.
-> #### * Vegetables and fruits that had 'gone bad'
-> #### * Unused Pizza Dough
-> #### * Chicken and Lamb Kebabs, pita bread, yoghurt, salads
+> * #### Expired product, so anything from salsa to ranch, meat as well
+> * #### Noodles, Fries
+> * #### Deli products--fried chicken, deli meat, deli cheese, sandwiches, salads, puddings, sandwich ingredients
+> * #### Bread, cookies, and meat
+> * #### If bad or expired dates - the rest if still good would get donated to food banks & Mary's place same day for that night hand outs.
+> * #### Vegetables and fruits that had 'gone bad'
+> * #### Unused Pizza Dough
+> * #### Chicken and Lamb Kebabs, pita bread, yoghurt, salads
 
 #### 4. Did your organization donate surplus food to nonprofits?
 ![Screenshot 2022-05-10 191830](https://user-images.githubusercontent.com/89368363/167749862-5750c767-a078-4f1c-9d59-02635e76d81b.png)
@@ -94,7 +94,7 @@
 ![Screenshot 2022-05-10 192025](https://user-images.githubusercontent.com/89368363/167749923-76bd681e-0564-43ef-a510-9f1e2798a848.png)
 
 #### 7. If you answered 'Yes' to the previous question, what kind of products were sold?
-> #### * No responses
+> * #### No responses
 #### 8. Were you alarmed by the amount of surplus food at your job?
 ![Screenshot 2022-05-10 192107](https://user-images.githubusercontent.com/89368363/167750097-89014b9e-5e84-4ad8-96c7-9b5d3a15f010.png)
 
