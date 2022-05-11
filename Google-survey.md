@@ -34,13 +34,23 @@
 ![Screenshot 2022-05-10 190445](https://user-images.githubusercontent.com/89368363/167748670-0dd0eeda-478f-4a58-affb-daa4413a9d89.png)
 
 #### 5. If you answered 'Yes' to the previous question, what kind of products were donated?
-![Screenshot 2022-05-10 190509](https://user-images.githubusercontent.com/89368363/167748683-56a01808-23d0-484a-92ea-ef73d940a5d2.png)
+> #### * I don't know.
 
 #### 6. Did your employer sell surplus food to discounted markets such as Grocery Outlet?
+![Screenshot 2022-05-10 190509](https://user-images.githubusercontent.com/89368363/167748683-56a01808-23d0-484a-92ea-ef73d940a5d2.png)
+
 #### 7. If you answered 'Yes' to the previous question, what kind of products were sold?
+> #### * No responses
+
 #### 8. Were you alarmed by the amount of surplus food at your job?
+![Screenshot 2022-05-10 190708](https://user-images.githubusercontent.com/89368363/167748836-4137dceb-aab2-411c-b34d-7e27817cdb6a.png)
+
 #### 9. Were you provided staff meals?
+![Screenshot 2022-05-10 190723](https://user-images.githubusercontent.com/89368363/167748847-899afff3-1a3c-47ab-96ef-f7b0565c05e0.png)
+
 #### 10. If you answered 'Yes' to the previous question, were staff meals made from surplus food?
+![Screenshot 2022-05-10 190750](https://user-images.githubusercontent.com/89368363/167748876-91a334b2-5dc8-4dc8-b5b8-12074281e300.png)
+
 #### 11. Were you gifted surplus food to take home?
 #### 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
 
