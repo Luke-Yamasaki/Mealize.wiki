@@ -31,7 +31,11 @@
 > ##### * I honestly don't know. I just worked up front for a short time.
 
 #### 4. Did your organization donate surplus food to nonprofits?
+![Screenshot 2022-05-10 190445](https://user-images.githubusercontent.com/89368363/167748670-0dd0eeda-478f-4a58-affb-daa4413a9d89.png)
+
 #### 5. If you answered 'Yes' to the previous question, what kind of products were donated?
+![Screenshot 2022-05-10 190509](https://user-images.githubusercontent.com/89368363/167748683-56a01808-23d0-484a-92ea-ef73d940a5d2.png)
+
 #### 6. Did your employer sell surplus food to discounted markets such as Grocery Outlet?
 #### 7. If you answered 'Yes' to the previous question, what kind of products were sold?
 #### 8. Were you alarmed by the amount of surplus food at your job?
