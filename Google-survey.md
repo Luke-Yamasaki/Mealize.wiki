@@ -21,5 +21,13 @@
 > ##### * Homegrown Tap & Dough in Olde Town Arvada
 > ##### * King Soopers
 
+#### 2. Did your employer throw out surplus food, excluding consumer waste?
+![Screenshot 2022-05-10 190133](https://user-images.githubusercontent.com/89368363/167748387-e23b947a-c5ee-4518-965e-04e3bef5bdef.png)
+
+#### 3. If you answered yes to the previous question, what kind of products did your employer discard?
+> ##### * A lot of discarded food was prepared food that was leftover from the day.
+> ##### * Meats, starches, vegetables, and desserts
+> ##### * Mostly vegetables and salad! Healthy foods are the ones that are perishable!
+> ##### * I honestly don't know. I just worked up front for a short time.
 ## Survey responses from 2022:
 
