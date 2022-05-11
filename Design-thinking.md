@@ -1,5 +1,4 @@
-## This portion of the project was completed at the Rocky Mountain College of Art and Design.
-### The class was called Interaction Design, and we followed the Interaction Design Foundation's model of Design Thinking. 
+## This method of rapid ideation and iteration was influenced by the Interaction Design Foundation's model of Design Thinking. 
 
 ![Screenshot 2022-05-10 200722](https://user-images.githubusercontent.com/89368363/167754909-9a567462-1939-4039-b375-b13e1152a2a5.png)
 ![Screenshot 2022-05-10 200734](https://user-images.githubusercontent.com/89368363/167754913-0d15490b-9017-4e13-8710-e9ea01f4116e.png)
