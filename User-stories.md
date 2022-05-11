@@ -90,11 +90,12 @@ As a logged out user:
 ## Update an item or request
 #### When I am logged in as a manager:
 > * I want to edit my posts by clicking an edit button that replaces the usual request or ask question button.
-> * I expect to be taken to a form page identical to creating a new restaurant listing pre-populated with the previous values.
+> * I expect to see the same modal form but have it be pre-populated with the previous values.
+> * When I click on the input, I expect the data to persist and not disappear so that I don't have to re-enter information.
 
-## Delete a Restaurant Listing
-#### When I am logged in as the owner of a restaurant:
-> * I want to be able to delete my restaurant listings
+## Delete an item or request
+#### When I am logged in as a manager:
+> * I want to be able to delete my post by clicking on a delete button that replaces the usual request or ask question buttons.
 
 # Reservations - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
 ## Create Reservation
