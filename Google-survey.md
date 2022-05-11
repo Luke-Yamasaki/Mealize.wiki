@@ -86,9 +86,15 @@
 > #### * Chicken and Lamb Kebabs, pita bread, yoghurt, salads
 
 #### 4. Did your organization donate surplus food to nonprofits?
+![Screenshot 2022-05-10 191830](https://user-images.githubusercontent.com/89368363/167749862-5750c767-a078-4f1c-9d59-02635e76d81b.png)
+
 #### 5. If you answered 'Yes' to the previous question, what kind of products were donated?
+> #### * Mary's Place of Seattle, WA.
 #### 6. Did your employer sell surplus food to discounted markets such as Grocery Outlet?
+![Screenshot 2022-05-10 192025](https://user-images.githubusercontent.com/89368363/167749923-76bd681e-0564-43ef-a510-9f1e2798a848.png)
+
 #### 7. If you answered 'Yes' to the previous question, what kind of products were sold?
+> #### * No responses
 #### 8. Were you alarmed by the amount of surplus food at your job?
 #### 9. Were you provided staff meals?
 #### 10. If you answered 'Yes' to the previous question, were staff meals made from surplus food?
