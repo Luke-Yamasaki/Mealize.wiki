@@ -1,4 +1,3 @@
-User personas
 ![Screenshot 2022-05-10 194518](https://user-images.githubusercontent.com/89368363/167752303-a6b4369a-8edc-4d66-903f-a6a29fd75a9c.png)
 ![Screenshot 2022-05-10 194536](https://user-images.githubusercontent.com/89368363/167752311-a8628532-4391-413b-a141-dc358a795bdf.png)
 ![Screenshot 2022-05-10 194555](https://user-images.githubusercontent.com/89368363/167752315-d0b7c89a-523f-47df-b0e4-5b979cdcaffe.png)
