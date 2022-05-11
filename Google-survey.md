@@ -29,5 +29,28 @@
 > ##### * Meats, starches, vegetables, and desserts
 > ##### * Mostly vegetables and salad! Healthy foods are the ones that are perishable!
 > ##### * I honestly don't know. I just worked up front for a short time.
+
+#### 4. Did your organization donate surplus food to nonprofits?
+#### 5. If you answered 'Yes' to the previous question, what kind of products were donated?
+#### 6. Did your employer sell surplus food to discounted markets such as Grocery Outlet?
+#### 7. If you answered 'Yes' to the previous question, what kind of products were sold?
+#### 8. Were you alarmed by the amount of surplus food at your job?
+#### 9. Were you provided staff meals?
+#### 10. If you answered 'Yes' to the previous question, were staff meals made from surplus food?
+#### 11. Were you gifted surplus food to take home?
+#### 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
+
 ## Survey responses from 2022:
+#### 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
+#### 2. Did your employer throw out surplus food, excluding consumer waste?
+#### 3. If you answered yes to the previous question, what kind of products did your employer discard?
+#### 4. Did your organization donate surplus food to nonprofits?
+#### 5. If you answered 'Yes' to the previous question, what kind of products were donated?
+#### 6. Did your employer sell surplus food to discounted markets such as Grocery Outlet?
+#### 7. If you answered 'Yes' to the previous question, what kind of products were sold?
+#### 8. Were you alarmed by the amount of surplus food at your job?
+#### 9. Were you provided staff meals?
+#### 10. If you answered 'Yes' to the previous question, were staff meals made from surplus food?
+#### 11. Were you gifted surplus food to take home?
+#### 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
 
