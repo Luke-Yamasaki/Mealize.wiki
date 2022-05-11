@@ -55,8 +55,9 @@
 ![Screenshot 2022-05-10 190834](https://user-images.githubusercontent.com/89368363/167748965-977ff839-56b4-4a2c-9ddd-13c0ef537a58.png)
 
 #### 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
-![Screenshot 2022-05-10 190847](https://user-images.githubusercontent.com/89368363/167748984-e43cca4d-e34a-45a3-95c2-4bf6ca3e1585.png)
-
+> #### * 
+> #### * 
+> #### * 
 ## Survey responses from 2022:
 #### 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
 #### 2. Did your employer throw out surplus food, excluding consumer waste?
@@ -70,4 +71,5 @@
 #### 10. If you answered 'Yes' to the previous question, were staff meals made from surplus food?
 #### 11. Were you gifted surplus food to take home?
 #### 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
+![Screenshot 2022-05-10 190847](https://user-images.githubusercontent.com/89368363/167748984-e43cca4d-e34a-45a3-95c2-4bf6ca3e1585.png)
 
