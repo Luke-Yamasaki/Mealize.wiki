@@ -17,10 +17,10 @@
 
 ## Survey responses from 2021:
 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
-* Actually worked in a hospital kitchen at Littleton Adventist Hospital
-* Marriot hotel
-* Homegrown Tap & Dough in Olde Town Arvada
-* King Soopers
+> * Actually worked in a hospital kitchen at Littleton Adventist Hospital
+> * Marriot hotel
+> * Homegrown Tap & Dough in Olde Town Arvada
+> * King Soopers
 
 ## Survey responses from 2022:
 
