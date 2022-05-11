@@ -75,22 +75,21 @@ As a logged out user:
 > * I expect to be redirected to the news feed with my request at the very top. 
 
 
-## Read Restaurant Listings
+## Read items and requests
 #### Regardless of being logged in:
-> * I expect to be able to view all restaurant listings available
-> * I expect to be able to see reviews for each of those restaurants
-#### When I'm on the restaurant listings page:
-> * I expect to view all restaurants with key details and a rating in a succinct container.
-> * I expect to be able to search for a restaurant according to the suggested search variables. (i.e. cuisine or name)
+> * I expect to be able to view all items and requests
+> * I expect to be able to see available, pending, completed and expired items and requests.
+> * I expect Mealize to archive all posts so that I have a good understanding of food waste in my city.
+#### When I'm on the home page:
+> * I expect to view all posts and filter them by favorites, availability, type and organization.
 #### When I search for a restaurant:
-> * I expect to see a list of restaurants that match what I searched
-#### When I am logged in and am a business owner:
-> * When I'm on my profile page I can see an option to view my owned restaurants
+> * I expect to be able to search for food categories, businesses and nonprofits in the search bar.
+#### When I am logged in and am a manager:
+> * When I'm on my profile settings page I expect to see all of my posts.
 
-
-## Update a Restaurant Listing
-#### When I am logged in as the owner of a restaurant:
-> * I want to edit any restaurant listings I own by clicking an edit button.
+## Update an item or request
+#### When I am logged in as a manager:
+> * I want to edit my posts by clicking an edit button that replaces the usual request or ask question button.
 > * I expect to be taken to a form page identical to creating a new restaurant listing pre-populated with the previous values.
 
 ## Delete a Restaurant Listing
@@ -153,17 +152,19 @@ As a logged out user:
 > * I expect my previous review to be removed and replaced with a 'redacted' review box.
 
 
-# Favorites - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
+# Favorites
 ## Adding to Favorites
 #### As a logged in user:
-> * I expect to see a 'heart' icon on a restaurant's page which indicates the ability to be added to a 'favorites' list.
+> * I expect to see a low opacity heart icon on an item or request card.
+> * If I click on it, I expect to see the icon get filled in and have the card added to my favorites list.
 #### As an unregistered user:
-> * I expect to be directed to the sign in page if I try to add a favorite.
+> * I do not expect to see a heart icon at all.
 
 ## Viewing Favorites
 #### As a logged in user:
-> * I expect to see a list of my favorite restaurants that I have chosen to add
+> * I expect to see a favorites filter or page that contains all of my liked items or requests.
 
 ## Deleting Favorites
 #### As a logged in user:
-> * I want to be able to delete a favorited restaurant from either the restaurant's page itself by clicking the 'heart' again or clicking the delete button in the favorites list.
+> * I want to be able to delete liked posts by clicking on the hear icon.
+> * I expect the fill of the icon to go back to low opacity mode.
