@@ -15,6 +15,4 @@
 *  Business managers can post pictures of surplus food.
    > Business managers will not waste time attempting to deliver food to nonprofits, only to find out that the nonprofit will not accept their items such as bread, pasta, or refrigerated/frozen foods. 
 
-### Empathy map
-![Screenshot 2022-05-10 202138](https://user-images.githubusercontent.com/89368363/167756061-41b8b42a-4904-436a-86c1-b2ea92d2e34d.png)
 
