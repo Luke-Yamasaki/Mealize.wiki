@@ -1,5 +1,9 @@
 ## To determine the demand for food procurement services and applications, I sent surveys to food industry workers. This project has no funding, so the response rate is low, but I did my best to assess the relevance of this project by spreading out the survey over a year. 
 
+## TLDR; 
+### Empathy map
+![Screenshot 2022-05-10 202138](https://user-images.githubusercontent.com/89368363/167756061-41b8b42a-4904-436a-86c1-b2ea92d2e34d.png)
+
 ## Here is a list of all questions asked:
 #### 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
 #### 2. Did your employer throw out surplus food, excluding consumer waste?
