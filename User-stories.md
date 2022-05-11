@@ -97,12 +97,12 @@ As a logged out user:
 #### When I am logged in as a manager:
 > * I want to be able to delete my post by clicking on a delete button that replaces the usual request or ask question buttons.
 
-# Reservations - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
+# Reserve pickup time
 ## Create Reservation
-#### As a logged in user:
-> * I want to be able to create a reservation for a specific restaurant
-> * When I click on an available time slot I expect the reservation form modal to appear
-> * When the create reservation modal is displayed I expect to be able to be able to fill out the necessary form data and click submit to create the reservation
+#### As a logged in nonprofit manager:
+> * I want to be able to create a reservation to pick up food from a business.
+> * When I click on an available time slot I expect the reservation form modal to appear.
+> * When the create reservation modal is displayed I expect to see a list of time slots as well as the business's address.
 
 ## Read Reservations
 #### As a logged in or logged out user:
