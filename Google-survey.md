@@ -1,5 +1,6 @@
 ## To determine the demand for food procurement services and applications, I sent surveys to food industry workers. This project has no funding, so the response rate is low, but I did my best to assess the relevance of this project by spreading out the survey over a year. 
 
+## Please scroll down for responses, otherwise this empathy map summarizes key findings.
 ### Empathy map
 ![Screenshot 2022-05-10 202138](https://user-images.githubusercontent.com/89368363/167756061-41b8b42a-4904-436a-86c1-b2ea92d2e34d.png)
 
