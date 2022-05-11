@@ -1,7 +1,7 @@
 # Google survey
-## To determine the demand for food procurement services and applications, I sent surveys to food industry workers in my immediate surroundings. This project has no funding, so the response rate is low, but I did my best to assess the relevance of this project by spreading out the survey over a year. 
+### To determine the demand for food procurement services and applications, I sent surveys to food industry workers in my immediate surroundings. This project has no funding, so the response rate is low, but I did my best to assess the relevance of this project by spreading out the survey over a year. 
 
-## Here is the list of questions asked:
+## Here is a list of all questions asked:
 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
 2. Did your employer throw out surplus food, excluding consumer waste?
 3. If you answered yes to the previous question, what kind of products did your employer discard?
@@ -15,12 +15,12 @@
 11. Were you gifted surplus food to take home?
 12. Do you think that restaurants and grocery stores regularly have sustainable, healthy surplus food that they are able to donate to nonprofits?
 
-Survey responses from 2021:
+## Survey responses from 2021:
 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
 * Actually worked in a hospital kitchen at Littleton Adventist Hospital
 * Marriot hotel
 * Homegrown Tap & Dough in Olde Town Arvada
 * King Soopers
 
-Survey responses from 2022:
+## Survey responses from 2022:
 
