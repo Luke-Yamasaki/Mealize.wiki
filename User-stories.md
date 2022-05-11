@@ -2,9 +2,6 @@
 ![Screenshot 2022-05-10 194536](https://user-images.githubusercontent.com/89368363/167752311-a8628532-4391-413b-a141-dc358a795bdf.png)
 ![Screenshot 2022-05-10 194555](https://user-images.githubusercontent.com/89368363/167752315-d0b7c89a-523f-47df-b0e4-5b979cdcaffe.png)
 
-### Empathy map
-![Screenshot 2022-05-10 202138](https://user-images.githubusercontent.com/89368363/167756061-41b8b42a-4904-436a-86c1-b2ea92d2e34d.png)
-
 # User Authentication
 ## Demo
 #### As a demo user:
