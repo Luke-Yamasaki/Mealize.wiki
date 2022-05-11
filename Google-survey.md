@@ -1,4 +1,4 @@
-## To determine the demand for food procurement services and applications, I sent surveys to food industry workers in my immediate surroundings. This project has no funding, so the response rate is low, but I did my best to assess the relevance of this project by spreading out the survey over a year. 
+## To determine the demand for food procurement services and applications, I sent surveys to food industry workers. This project has no funding, so the response rate is low, but I did my best to assess the relevance of this project by spreading out the survey over a year. 
 
 ## Here is a list of all questions asked:
 #### 1. If you have worked in the food industry, please list the name(s) of the business(es) you were employed at.
